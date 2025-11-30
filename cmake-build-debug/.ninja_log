@@ -1,0 +1,7 @@
+# ninja log v5
+385	500	1764508399904669304	HtmlLexer	1dfbe3eb91731cef
+88	385	1764508399785305537	CMakeFiles/HtmlLexer.dir/lex.yy.c.o	bc4ca707613ca9c2
+1	88	1764508399493806104	/Users/lesyapevna/Downloads/HtmlLexer/cmake-build-debug/lex.yy.c	b6a73bb891a9da2a
+2	244	1764508102834147549	CMakeFiles/HtmlLexer.dir/main.cpp.o	cd49f060bc78c276
+1	88	1764508399493806104	lex.yy.c	b6a73bb891a9da2a
+0	303	1764509107091723797	build.ninja	b554205ff819e35b

@@ -1,0 +1,9 @@
+#define DOCTYPE_TOK 1
+#define TAG_TOK 2
+#define CLOSE_TAG_TOK 3
+#define STRING_TOK 4
+#define SYMBOL_TOK 5
+#define WORD_TOK 6
+#define COMMENT_START_TOK 7
+#define COMMENT_END_TOK 8
+#define CHAR_TOK 9
